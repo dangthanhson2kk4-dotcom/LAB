@@ -1,0 +1,53 @@
+module part5 (SW, LEDR, HEX3, HEX2, HEX1, HEX0);
+    input [9:0] SW;
+    output [9:0] LEDR;
+    output [0:6] HEX3, HEX2, HEX1, HEX0;
+
+    wire [1:0] M3, M2, M1, M0;
+
+    // Hiển thị trạng thái switch lên LED đỏ
+    assign LEDR = SW;
+
+    // Bốn bộ MUX để xoay vòng ký tự d-E-1-0
+    // Thay đổi thứ tự các nhóm SW7-6, SW5-4... để tạo hiệu ứng xoay
+    mux_2bit_4to1 U3 (SW[9:8], SW[7:6], SW[5:4], SW[3:2], SW[1:0], M3);
+    mux_2bit_4to1 U2 (SW[9:8], SW[5:4], SW[3:2], SW[1:0], SW[7:6], M2);
+    mux_2bit_4to1 U1 (SW[9:8], SW[3:2], SW[1:0], SW[7:6], SW[5:4], M1);
+    mux_2bit_4to1 U0 (SW[9:8], SW[1:0], SW[7:6], SW[5:4], SW[3:2], M0);
+
+    // Bốn bộ giải mã để hiển thị lên HEX3-HEX0
+    char_7seg H3 (M3, HEX3);
+    char_7seg H2 (M2, HEX2);
+    char_7seg H1 (M1, HEX1);
+    char_7seg H0 (M0, HEX0);
+endmodule
+
+// Module bộ dồn kênh 4-sang-1 (2-bit)
+module mux_2bit_4to1 (S, U, V, W, X, M);
+    input [1:0] S, U, V, W, X;
+    output reg [1:0] M;
+    always @(*) begin
+        case (S)
+            2'b00: M = U;
+            2'b01: M = V;
+            2'b10: M = W;
+            2'b11: M = X;
+        endcase
+    end
+endmodule
+
+// Module giải mã 7 đoạn cho d, E, 1, 0
+module char_7seg (C, Display);
+    input [1:0] C;
+    output [0:6] Display;
+    /* Mã C: 00=d, 01=E, 10=1, 11=0
+       Logic 0 sáng, 1 tắt
+    */
+    assign Display[0] = (C == 2'b10); // Tắt đoạn 0 khi hiện '1'
+    assign Display[1] = (C == 2'b01); // Tắt đoạn 1 khi hiện 'E'
+    assign Display[2] = (C == 2'b01); // Tắt đoạn 2 khi hiện 'E'
+    assign Display[3] = (C == 2'b10); // Tắt đoạn 3 khi hiện '1'
+    assign Display[4] = 0;             // Luôn sáng
+    assign Display[5] = (C == 2'b10); // Tắt đoạn 5 khi hiện '1'
+    assign Display[6] = (C == 2'b10 | C == 2'b11); // Tắt khi hiện '1', '0'
+endmodule

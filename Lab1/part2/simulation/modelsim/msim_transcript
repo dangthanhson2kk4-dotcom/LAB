@@ -1,0 +1,280 @@
+# Reading D:/modensim/modelsim_ase/tcl/vsim/pref.tcl
+# do part2_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying D:/modensim/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+D:/QUATUS/lab1/part2 {D:/QUATUS/lab1/part2/de10_lite_golden_top.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:37:40 on Mar 03,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+D:/QUATUS/lab1/part2" D:/QUATUS/lab1/part2/de10_lite_golden_top.v 
+# -- Compiling module DE10_LITE_Golden_Top
+# 
+# Top level modules:
+# 	DE10_LITE_Golden_Top
+# End time: 09:37:40 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:04 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2_tb.v 
+# -- Compiling module part2_tb
+# 
+# Top level modules:
+# 	part2_tb
+# End time: 09:38:04 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part2_tb -t 100ns
+# vsim -gui -l msim_transcript work.part2_tb -t 100ns 
+# Start time: 09:38:20 on Mar 03,2026
+# Loading work.part2_tb
+# ** Error: (vsim-3033) D:/QUATUS/lab1/part2/part2_tb.v(10): Instantiation of 'part2' failed. The design unit was not found.
+#    Time: 0 ns  Iteration: 0  Instance: /part2_tb File: D:/QUATUS/lab1/part2/part2_tb.v
+#         Searched libraries:
+#             D:/QUATUS/lab1/part2/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 09:38:21 on Mar 03,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+add wave *
+vsim -gui -l msim_transcript work.part2_tb
+# vsim -gui -l msim_transcript work.part2_tb 
+# Start time: 09:38:50 on Mar 03,2026
+# Loading work.part2_tb
+# ** Error: (vsim-3033) D:/QUATUS/lab1/part2/part2_tb.v(10): Instantiation of 'part2' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /part2_tb File: D:/QUATUS/lab1/part2/part2_tb.v
+#         Searched libraries:
+#             D:/QUATUS/lab1/part2/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 09:38:50 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vsim -gui -l msim_transcript work.part2_tb -t fs
+# vsim -gui -l msim_transcript work.part2_tb -t fs 
+# Start time: 09:39:15 on Mar 03,2026
+# Loading work.part2_tb
+# ** Error: (vsim-3033) D:/QUATUS/lab1/part2/part2_tb.v(10): Instantiation of 'part2' failed. The design unit was not found.
+#    Time: 0 fs  Iteration: 0  Instance: /part2_tb File: D:/QUATUS/lab1/part2/part2_tb.v
+#         Searched libraries:
+#             D:/QUATUS/lab1/part2/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 09:39:15 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:40:06 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2.v 
+# -- Compiling module part2
+# 
+# Top level modules:
+# 	part2
+# End time: 09:40:06 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:40:09 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part2/part2_tb.v 
+# -- Compiling module part2_tb
+# 
+# Top level modules:
+# 	part2_tb
+# End time: 09:40:09 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript -t fs work.part2_tb
+# vsim -gui -l msim_transcript -t fs work.part2_tb 
+# Start time: 09:40:16 on Mar 03,2026
+# Loading work.part2_tb
+# Loading work.part2
+add wave *
+run 1000ns
+# --- Bat dau mo phong Part 2 (MUX 4-bit) ---
+# Time=0 | S(SW9)=0 | X(SW3-0)=a | Y(SW7-4)=5 | LEDR3-0=a
+# Time=20000000 | S(SW9)=1 | X(SW3-0)=a | Y(SW7-4)=5 | LEDR3-0=5
+# Time=40000000 | S(SW9)=1 | X(SW3-0)=f | Y(SW7-4)=5 | LEDR3-0=5
+# Time=60000000 | S(SW9)=1 | X(SW3-0)=f | Y(SW7-4)=0 | LEDR3-0=0
+# Time=80000000 | S(SW9)=0 | X(SW3-0)=f | Y(SW7-4)=0 | LEDR3-0=f
+# --- Ket thuc mo phong ---
+# ** Note: $finish    : D:/QUATUS/lab1/part2/part2_tb.v(43)
+#    Time: 100 ns  Iteration: 0  Instance: /part2_tb
+# 1
+# Break in Module part2_tb at D:/QUATUS/lab1/part2/part2_tb.v line 43
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part1/part1.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:41:27 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part1/part1.v 
+# -- Compiling module part1
+# 
+# Top level modules:
+# 	part1
+# End time: 09:41:27 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part1/part1_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:41:28 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part1/part1_tb.v 
+# -- Compiling module part1_tb
+# 
+# Top level modules:
+# 	part1_tb
+# End time: 09:41:28 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Load canceled
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part3/part3.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:48:34 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part3/part3.v 
+# -- Compiling module mux4to1_2bit
+# 
+# Top level modules:
+# 	mux4to1_2bit
+# End time: 09:48:34 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part3/part3_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:48:36 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part3/part3_tb.v 
+# -- Compiling module mux4to1_2bit_tb
+# 
+# Top level modules:
+# 	mux4to1_2bit_tb
+# End time: 09:48:36 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript -t fs work.mux4to1_2bit_tb
+# End time: 09:48:52 on Mar 03,2026, Elapsed time: 0:08:36
+# Errors: 1, Warnings: 0
+# vsim -gui -l msim_transcript -t fs work.mux4to1_2bit_tb 
+# Start time: 09:48:52 on Mar 03,2026
+# Loading work.mux4to1_2bit_tb
+# Loading work.mux4to1_2bit
+add wave *
+run 1000ns
+# ** Note: $finish    : D:/QUATUS/lab1/part3/part3_tb.v(26)
+#    Time: 80 ns  Iteration: 0  Instance: /mux4to1_2bit_tb
+# 1
+# Break in Module mux4to1_2bit_tb at D:/QUATUS/lab1/part3/part3_tb.v line 26
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part4/part4.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:55:31 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part4/part4.v 
+# -- Compiling module part4
+# 
+# Top level modules:
+# 	part4
+# End time: 09:55:32 on Mar 03,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part4/part4_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:55:33 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part4/part4_tb.v 
+# -- Compiling module part4_tb
+# 
+# Top level modules:
+# 	part4_tb
+# End time: 09:55:33 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript -t fs work.part4_tb
+# End time: 09:55:41 on Mar 03,2026, Elapsed time: 0:06:49
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript -t fs work.part4_tb 
+# Start time: 09:55:41 on Mar 03,2026
+# Loading work.part4_tb
+# Loading work.part4
+add wave *
+run 1000ns
+# SW=00 | HEX0=0000000
+# SW=01 | HEX0=0110000
+# SW=10 | HEX0=1001011
+# SW=11 | HEX0=0000001
+# ** Note: $finish    : D:/QUATUS/lab1/part4/part4_tb.v(17)
+#    Time: 80 ns  Iteration: 0  Instance: /part4_tb
+# 1
+# Break in Module part4_tb at D:/QUATUS/lab1/part4/part4_tb.v line 17
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part5/part5.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:00:39 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part5/part5.v 
+# -- Compiling module part5
+# -- Compiling module mux_2bit_4to1
+# -- Compiling module char_7seg
+# 
+# Top level modules:
+# 	part5
+# End time: 10:00:39 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part5/part5_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:00:40 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part5/part5_tb.v 
+# -- Compiling module part5_tb
+# 
+# Top level modules:
+# 	part5_tb
+# End time: 10:00:40 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript -t fs work.part5_tb
+# End time: 10:00:50 on Mar 03,2026, Elapsed time: 0:05:09
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript -t fs work.part5_tb 
+# Start time: 10:00:50 on Mar 03,2026
+# Loading work.part5_tb
+# Loading work.part5
+# Loading work.mux_2bit_4to1
+# Loading work.char_7seg
+add wave *
+run 1000ns
+# ** Note: $finish    : D:/QUATUS/lab1/part5/part5_tb.v(16)
+#    Time: 80 ns  Iteration: 0  Instance: /part5_tb
+# 1
+# Break in Module part5_tb at D:/QUATUS/lab1/part5/part5_tb.v line 16
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part6/part6_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:07:00 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part6/part6_tb.v 
+# -- Compiling module part6_tb
+# 
+# Top level modules:
+# 	part6_tb
+# End time: 10:07:00 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/lab1/part6/part6.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:07:01 on Mar 03,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/lab1/part6/part6.v 
+# -- Compiling module part6
+# -- Compiling module mux6to1
+# -- Compiling module decoder3bit
+# 
+# Top level modules:
+# 	part6
+# End time: 10:07:01 on Mar 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript -t fs work.part6_tb
+# End time: 10:07:10 on Mar 03,2026, Elapsed time: 0:06:20
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript -t fs work.part6_tb 
+# Start time: 10:07:10 on Mar 03,2026
+# Loading work.part6_tb
+# Loading work.part6
+# Loading work.mux6to1
+# Loading work.decoder3bit
+add wave *
+run 1000ns
+# --- Bat dau mo phong Part VI: Xoay chu tren 6 HEX ---
+# Time=0 | SW[9:7]=000 | HEX5..0 hien thi chuoi xoay
+# Time=20000000 | SW[9:7]=001 | HEX5..0 hien thi chuoi xoay
+# Time=40000000 | SW[9:7]=010 | HEX5..0 hien thi chuoi xoay
+# Time=60000000 | SW[9:7]=011 | HEX5..0 hien thi chuoi xoay
+# Time=80000000 | SW[9:7]=100 | HEX5..0 hien thi chuoi xoay
+# Time=100000000 | SW[9:7]=101 | HEX5..0 hien thi chuoi xoay
+# --- Ket thuc mo phong ---
+# ** Note: $finish    : D:/QUATUS/lab1/part6/part6_tb.v(40)
+#    Time: 120 ns  Iteration: 0  Instance: /part6_tb
+# 1
+# Break in Module part6_tb at D:/QUATUS/lab1/part6/part6_tb.v line 40
+# End time: 10:07:47 on Mar 03,2026, Elapsed time: 0:00:37
+# Errors: 0, Warnings: 0

@@ -1,0 +1,31 @@
+module part3 (SW, LEDR);
+    input [9:0] SW;
+    output [9:0] LEDR;
+
+    wire [1:0] s;
+    assign s = SW[9:8]; // Sử dụng 2 switch cao nhất để chọn kênh
+
+    // Định nghĩa logic MUX 4-to-1
+    // Giả sử ta so sánh theo giá trị s:
+    // 00 -> chọn đầu vào A (SW[3:0])
+    // 01 -> chọn đầu vào B (giá trị cố định)
+    // 10 -> chọn đầu vào C (giá trị cố định)
+    // 11 -> chọn đầu vào D (giá trị cố định)
+    
+    reg [3:0] m;
+
+    always @(*)
+    begin
+        case (s)
+            2'b00: m = SW[3:0];       // Kênh 0
+            2'b01: m = 4'b1010;       // Kênh 1
+            2'b10: m = 4'b0101;       // Kênh 2
+            2'b11: m = 4'b1111;       // Kênh 3
+            default: m = 4'b0000;
+        endcase
+    end
+
+    assign LEDR[3:0] = m;
+    assign LEDR[9:8] = s; // Hiển thị tín hiệu chọn
+    assign LEDR[7:4] = 4'b0; // Tắt các LED không dùng
+endmodule

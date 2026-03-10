@@ -1,0 +1,46 @@
+`timescale 1ns / 1ps
+
+module part2_tb;
+
+    // Khai báo biến kết nối
+    reg [9:0] sw_tb;
+    wire [9:0] ledr_tb;
+
+    // Gọi module part2 (Unit Under Test)
+    part2 uut (
+        .SW(sw_tb),
+        .LEDR(ledr_tb)
+    );
+
+    initial begin
+        $display("--- Bat dau mo phong Part 2 (MUX 4-bit) ---");
+        $monitor("Time=%0t | S(SW9)=%b | X(SW3-0)=%h | Y(SW7-4)=%h | LEDR3-0=%h", 
+                 $time, sw_tb[9], sw_tb[3:0], sw_tb[7:4], ledr_tb[3:0]);
+
+        // Trường hợp 1: S = 0, chọn X. Gán X=A, Y=5. Kết quả mong muốn LEDR=A
+        sw_tb[9]   = 1'b0;      // s = 0
+        sw_tb[3:0] = 4'hA;      // X = 1010
+        sw_tb[7:4] = 4'h5;      // Y = 0101
+        #20;
+
+        // Trường hợp 2: S = 1, chọn Y. Vẫn giữ X=A, Y=5. Kết quả mong muốn LEDR=5
+        sw_tb[9]   = 1'b1;      // s = 1
+        #20;
+
+        // Trường hợp 3: Thay đổi giá trị X khi S = 1. LEDR không được phép thay đổi
+        sw_tb[3:0] = 4'hF;      // X thay đổi thành 1111
+        #20;
+
+        // Trường hợp 4: Thay đổi giá trị Y khi S = 1. LEDR phải thay đổi theo Y
+        sw_tb[7:4] = 4'h0;      // Y thay đổi thành 0000
+        #20;
+
+        // Trường hợp 5: S = 0, chọn X. LEDR phải quay lại giá trị X (F)
+        sw_tb[9]   = 1'b0;
+        #20;
+
+        $display("--- Ket thuc mo phong ---");
+        $finish;
+    end
+
+endmodule

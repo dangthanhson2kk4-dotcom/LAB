@@ -1,0 +1,43 @@
+`timescale 1ns / 1ps  // Đơn vị thời gian là 1ns, độ phân giải 1ps
+
+module part1_tb;
+
+    // 1. Khai báo các biến kết nối
+    // Inputs của module chính trở thành 'reg' trong testbench
+    reg [9:0] sw_tb;
+    // Outputs của module chính trở thành 'wire' trong testbench
+    wire [9:0] ledr_tb;
+
+    // 2. Gọi module 'part1' cần test (Unit Under Test - UUT)
+    part1 uut (
+        .SW(sw_tb),
+        .LEDR(ledr_tb)
+    );
+
+    // 3. Tạo kịch bản mô phỏng
+    initial begin
+        // Hiển thị thông tin trong bảng console
+        $display("Bat dau mo phong...");
+        $monitor("Time=%0t | SW=%b | LEDR=%b", $time, sw_tb, ledr_tb);
+
+        // Trường hợp 1: Tất cả switch tắt
+        sw_tb = 10'b0000000000;
+        #20; // Đợi 20 đơn vị thời gian
+
+        // Trường hợp 2: Bật switch 0, 1, 2
+        sw_tb = 10'b0000000111;
+        #20;
+
+        // Trường hợp 3: Bật các switch xen kẽ
+        sw_tb = 10'b1010101010;
+        #20;
+
+        // Trường hợp 4: Tất cả switch bật
+        sw_tb = 10'b1111111111;
+        #20;
+
+        $display("Ket thuc mo phong.");
+        $finish; // Dừng mô phỏng
+    end
+
+endmodule

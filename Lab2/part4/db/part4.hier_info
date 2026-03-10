@@ -1,0 +1,263 @@
+|part4
+SW[0] => Y[0].IN2
+SW[1] => Y[1].IN2
+SW[2] => Y[2].IN2
+SW[3] => Y[3].IN2
+SW[4] => X[0].IN2
+SW[5] => X[1].IN2
+SW[6] => X[2].IN2
+SW[7] => X[3].IN2
+SW[8] => cin.IN1
+HEX5[0] <= bcd_7seg:disp_X.display
+HEX5[1] <= bcd_7seg:disp_X.display
+HEX5[2] <= bcd_7seg:disp_X.display
+HEX5[3] <= bcd_7seg:disp_X.display
+HEX5[4] <= bcd_7seg:disp_X.display
+HEX5[5] <= bcd_7seg:disp_X.display
+HEX5[6] <= bcd_7seg:disp_X.display
+HEX3[0] <= bcd_7seg:disp_Y.display
+HEX3[1] <= bcd_7seg:disp_Y.display
+HEX3[2] <= bcd_7seg:disp_Y.display
+HEX3[3] <= bcd_7seg:disp_Y.display
+HEX3[4] <= bcd_7seg:disp_Y.display
+HEX3[5] <= bcd_7seg:disp_Y.display
+HEX3[6] <= bcd_7seg:disp_Y.display
+HEX1[0] <= HEX1[5].DB_MAX_OUTPUT_PORT_TYPE
+HEX1[1] <= <GND>
+HEX1[2] <= <GND>
+HEX1[3] <= HEX1[5].DB_MAX_OUTPUT_PORT_TYPE
+HEX1[4] <= HEX1[5].DB_MAX_OUTPUT_PORT_TYPE
+HEX1[5] <= HEX1[5].DB_MAX_OUTPUT_PORT_TYPE
+HEX1[6] <= <VCC>
+HEX0[0] <= bcd_7seg:disp_S0.display
+HEX0[1] <= bcd_7seg:disp_S0.display
+HEX0[2] <= bcd_7seg:disp_S0.display
+HEX0[3] <= bcd_7seg:disp_S0.display
+HEX0[4] <= bcd_7seg:disp_S0.display
+HEX0[5] <= bcd_7seg:disp_S0.display
+HEX0[6] <= bcd_7seg:disp_S0.display
+LEDR[0] <= S_bin[0].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[1] <= S_bin[1].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[2] <= S_bin[2].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[3] <= S_bin[3].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[4] <= rca_4bit:adder_step1.cout
+LEDR[5] <= <GND>
+LEDR[6] <= <GND>
+LEDR[7] <= <GND>
+LEDR[8] <= <GND>
+LEDR[9] <= LEDR.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step1
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+cin => cin.IN1
+S[0] <= full_adder:FA0.s
+S[1] <= full_adder:FA1.s
+S[2] <= full_adder:FA2.s
+S[3] <= full_adder:FA3.s
+cout <= full_adder:FA3.co
+
+
+|part4|rca_4bit:adder_step1|full_adder:FA0
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step1|full_adder:FA1
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step1|full_adder:FA2
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step1|full_adder:FA3
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step2
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+cin => cin.IN1
+S[0] <= full_adder:FA0.s
+S[1] <= full_adder:FA1.s
+S[2] <= full_adder:FA2.s
+S[3] <= full_adder:FA3.s
+cout <= full_adder:FA3.co
+
+
+|part4|rca_4bit:adder_step2|full_adder:FA0
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step2|full_adder:FA1
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step2|full_adder:FA2
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|rca_4bit:adder_step2|full_adder:FA3
+a => a_xor_b.IN0
+b => a_xor_b.IN1
+b => co.IN1
+ci => s.IN1
+ci => co.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+co <= co.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|bcd_7seg:disp_X
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN0
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[2] => display.IN0
+bcd[2] => display.IN0
+bcd[2] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+display[0] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[1] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[2] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[3] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[4] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[5] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[6] <= display.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|bcd_7seg:disp_Y
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN0
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[2] => display.IN0
+bcd[2] => display.IN0
+bcd[2] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+display[0] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[1] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[2] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[3] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[4] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[5] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[6] <= display.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|part4|bcd_7seg:disp_S0
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN0
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[0] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[1] => display.IN1
+bcd[1] => display.IN0
+bcd[1] => display.IN1
+bcd[2] => display.IN0
+bcd[2] => display.IN0
+bcd[2] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+bcd[3] => display.IN1
+display[0] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[1] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[2] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[3] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[4] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[5] <= display.DB_MAX_OUTPUT_PORT_TYPE
+display[6] <= display.DB_MAX_OUTPUT_PORT_TYPE
+
+

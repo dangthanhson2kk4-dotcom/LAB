@@ -1,0 +1,399 @@
+# Reading D:/modensim/modelsim_ase/tcl/vsim/pref.tcl
+# do part1_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying D:/modensim/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+D:/QUATUS/Lab2/part1 {D:/QUATUS/Lab2/part1/de10_lite_golden_top.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:22:05 on Mar 10,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+D:/QUATUS/Lab2/part1" D:/QUATUS/Lab2/part1/de10_lite_golden_top.v 
+# -- Compiling module DE10_LITE_Golden_Top
+# 
+# Top level modules:
+# 	DE10_LITE_Golden_Top
+# End time: 19:22:05 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:22:23 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1.v 
+# -- Compiling module bcd_7seg
+# -- Compiling module PartI
+# 
+# Top level modules:
+# 	PartI
+# End time: 19:22:23 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:22:25 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1_tb.v 
+# -- Compiling module part1_tb
+# 
+# Top level modules:
+# 	part1_tb
+# End time: 19:22:25 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Load canceled
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:23:03 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part1/part1.v 
+# -- Compiling module bcd_7seg
+# -- Compiling module part1
+# 
+# Top level modules:
+# 	part1
+# End time: 19:23:04 on Mar 10,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part1_tb
+# vsim -gui -l msim_transcript work.part1_tb 
+# Start time: 19:23:18 on Mar 10,2026
+# Loading work.part1_tb
+# Loading work.part1
+# Loading work.bcd_7seg
+add wave *
+run 1000ns
+# Time	 SW_HEX1	 HEX1_Out	 SW_HEX0	 HEX0_Out
+#                    0	 0000	 1000000	 0000	 1000000
+# 
+# --- Testing HEX0 (0-15) ---
+#                30000	 0000	 1000000	 0001	 1111001
+#                40000	 0000	 1000000	 0010	 0100100
+#                50000	 0000	 1000000	 0011	 0110000
+#                60000	 0000	 1000000	 0100	 0011001
+#                70000	 0000	 1000000	 0101	 0010010
+#                80000	 0000	 1000000	 0110	 0000010
+#                90000	 0000	 1000000	 0111	 1111000
+#               100000	 0000	 1000000	 1000	 0000000
+#               110000	 0000	 1000000	 1001	 0010000
+#               120000	 0000	 1000000	 1010	 0000000
+#               130000	 0000	 1000000	 1011	 0000000
+#               140000	 0000	 1000000	 1100	 0000000
+#               150000	 0000	 1000000	 1101	 0000000
+#               160000	 0000	 1000000	 1110	 0000000
+#               170000	 0000	 1000000	 1111	 0000000
+#               180000	 0000	 1000000	 0000	 1000000
+# 
+# --- Testing HEX1 (0-15) ---
+#               240000	 0001	 1111001	 0000	 1000000
+#               250000	 0010	 0100100	 0000	 1000000
+#               260000	 0011	 0110000	 0000	 1000000
+#               270000	 0100	 0011001	 0000	 1000000
+#               280000	 0101	 0010010	 0000	 1000000
+#               290000	 0110	 0000010	 0000	 1000000
+#               300000	 0111	 1111000	 0000	 1000000
+#               310000	 1000	 0000000	 0000	 1000000
+#               320000	 1001	 0010000	 0000	 1000000
+#               330000	 1010	 0000000	 0000	 1000000
+#               340000	 1011	 0000000	 0000	 1000000
+#               350000	 1100	 0000000	 0000	 1000000
+#               360000	 1101	 0000000	 0000	 1000000
+#               370000	 1110	 0000000	 0000	 1000000
+#               380000	 1111	 0000000	 0000	 1000000
+#               390000	 0000	 1000000	 0000	 1000000
+# 
+# Ket thuc mo phong.
+# ** Note: $stop    : D:/QUATUS/Lab2/part1/part1_tb.v(46)
+#    Time: 440 ns  Iteration: 0  Instance: /part1_tb
+# Break in Module part1_tb at D:/QUATUS/Lab2/part1/part1_tb.v line 46
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part2/part2.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:33:11 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part2/part2.v 
+# -- Compiling module bcd_7seg
+# -- Compiling module part2
+# 
+# Top level modules:
+# 	part2
+# End time: 19:33:11 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part2/part2_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:33:12 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part2/part2_tb.v 
+# -- Compiling module part2_tb
+# 
+# Top level modules:
+# 	part2_tb
+# End time: 19:33:12 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part2_tb
+# End time: 19:33:25 on Mar 10,2026, Elapsed time: 0:10:07
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.part2_tb 
+# Start time: 19:33:25 on Mar 10,2026
+# Loading work.part2_tb
+# Loading work.part2
+# Loading work.bcd_7seg
+add wave *
+run -all
+# -------------------------------------------------
+#  SW(Dec) | SW(Bin) |  HEX1 (d1)  |  HEX0 (d0)  
+# -------------------------------------------------
+#     0    |   0000  |   1000000   |   1000000  
+#     1    |   0001  |   1000000   |   1111001  
+#     2    |   0010  |   1000000   |   0100100  
+#     3    |   0011  |   1000000   |   0110000  
+#     4    |   0100  |   1000000   |   0011001  
+#     5    |   0101  |   1000000   |   0010010  
+#     6    |   0110  |   1000000   |   0000010  
+#     7    |   0111  |   1000000   |   1111000  
+#     8    |   1000  |   1000000   |   0000000  
+#     9    |   1001  |   1000000   |   0010000  
+#    10    |   1010  |   1111001   |   1000000  
+#    11    |   1011  |   1111001   |   1111001  
+#    12    |   1100  |   1111001   |   0100100  
+#    13    |   1101  |   1111001   |   0110000  
+#    14    |   1110  |   1111001   |   0011001  
+#    15    |   1111  |   1111001   |   0010010  
+# -------------------------------------------------
+# Mo phong ket thuc.
+# ** Note: $stop    : D:/QUATUS/Lab2/part2/part2_tb.v(37)
+#    Time: 160 ns  Iteration: 0  Instance: /part2_tb
+# Break in Module part2_tb at D:/QUATUS/Lab2/part2/part2_tb.v line 37
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part3/part3.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:40:31 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part3/part3.v 
+# -- Compiling module full_adder
+# -- Compiling module part3
+# 
+# Top level modules:
+# 	part3
+# End time: 19:40:32 on Mar 10,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part3/part3_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:40:33 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part3/part3_tb.v 
+# -- Compiling module part3_tb
+# 
+# Top level modules:
+# 	part3_tb
+# End time: 19:40:33 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part3_tb
+# End time: 19:40:45 on Mar 10,2026, Elapsed time: 0:07:20
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.part3_tb 
+# Start time: 19:40:45 on Mar 10,2026
+# Loading work.part3_tb
+# Loading work.part3
+# Loading work.full_adder
+add wave *
+run -all
+# -----------------------------------------------
+#  cin |   A  (Dec) |   B  (Dec) | Cout | Sum (Dec)
+# -----------------------------------------------
+#   0  | 0000  ( 0) | 0000  ( 0) |   0  | 0000  ( 0)
+#   0  | 0101  ( 5) | 0011  ( 3) |   0  | 1000  ( 8)
+#   0  | 0111  ( 7) | 1000  ( 8) |   0  | 1111  (15)
+#   0  | 1111  (15) | 0001  ( 1) |   1  | 0000  ( 0)
+#   1  | 1010  (10) | 1010  (10) |   1  | 0101  ( 5)
+#   1  | 1111  (15) | 1111  (15) |   1  | 1111  (15)
+# -----------------------------------------------
+# ** Note: $stop    : D:/QUATUS/Lab2/part3/part3_tb.v(50)
+#    Time: 60 ns  Iteration: 0  Instance: /part3_tb
+# Break in Module part3_tb at D:/QUATUS/Lab2/part3/part3_tb.v line 50
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part4/part4.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:48:07 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part4/part4.v 
+# -- Compiling module bcd_7seg
+# -- Compiling module full_adder
+# -- Compiling module rca_4bit
+# -- Compiling module part4
+# 
+# Top level modules:
+# 	part4
+# End time: 19:48:07 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part4/part4_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:48:08 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part4/part4_tb.v 
+# -- Compiling module part4_tb
+# 
+# Top level modules:
+# 	part4_tb
+# End time: 19:48:08 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part4_tb
+# End time: 19:48:18 on Mar 10,2026, Elapsed time: 0:07:33
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.part4_tb 
+# Start time: 19:48:18 on Mar 10,2026
+# Loading work.part4_tb
+# Loading work.part4
+# Loading work.rca_4bit
+# Loading work.full_adder
+# Loading work.bcd_7seg
+add wave *
+run -all
+# -----------------------------------------------------------------
+#   cin | X(Dec) | Y(Dec) | LEDR[9] (Err) |  Raw Bin  | BCD Result 
+# -----------------------------------------------------------------
+#    0  |    3    |    4    |       0       |   0_0111  |     1 7    
+#    0  |    7    |    5    |       0       |   0_1100  |     0 2    
+#    1  |    8    |    8    |       0       |   1_0001  |     0 7    
+#    1  |    9    |    9    |       0       |   1_0011  |     0 9    
+#    0  |  10   |    2    |       1       |   0_1100  |   Error    
+# -----------------------------------------------------------------
+# ** Note: $stop    : D:/QUATUS/Lab2/part4/part4_tb.v(46)
+#    Time: 50 ns  Iteration: 0  Instance: /part4_tb
+# Break in Module part4_tb at D:/QUATUS/Lab2/part4/part4_tb.v line 46
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part5/part5.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:55:13 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part5/part5.v 
+# -- Compiling module bcd_7seg_behavioral
+# -- Compiling module part5
+# 
+# Top level modules:
+# 	part5
+# End time: 19:55:14 on Mar 10,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part5/part5_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:55:15 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part5/part5_tb.v 
+# -- Compiling module part5_tb
+# 
+# Top level modules:
+# 	part5_tb
+# End time: 19:55:15 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part5_tb
+# End time: 19:55:26 on Mar 10,2026, Elapsed time: 0:07:08
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.part5_tb 
+# Start time: 19:55:26 on Mar 10,2026
+# Loading work.part5_tb
+# Loading work.part5
+# Loading work.bcd_7seg_behavioral
+add wave *
+run -all
+# -----------------------------------------------
+#  c0 | A(Dec) | B(Dec) | S1 (Hex1) | S0 (Hex0) 
+# -----------------------------------------------
+#   0 |    5    |    3    |     1     |      8    
+#   0 |    7    |    6    |     0     |      3    
+#   1 |    9    |    9    |     0     |      9    
+# -----------------------------------------------
+# ** Note: $stop    : D:/QUATUS/Lab2/part5/part5_tb.v(34)
+#    Time: 30 ns  Iteration: 0  Instance: /part5_tb
+# Break in Module part5_tb at D:/QUATUS/Lab2/part5/part5_tb.v line 34
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part6/part6.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:59:38 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part6/part6.v 
+# -- Compiling module bcd_7seg
+# -- Compiling module part6
+# 
+# Top level modules:
+# 	part6
+# End time: 19:59:38 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part6/part6_tb.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:59:39 on Mar 10,2026
+# vlog -reportprogress 300 -work work D:/QUATUS/Lab2/part6/part6_tb.v 
+# -- Compiling module part6_tb
+# 
+# Top level modules:
+# 	part6_tb
+# End time: 19:59:39 on Mar 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.part6_tb
+# End time: 19:59:49 on Mar 10,2026, Elapsed time: 0:04:23
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.part6_tb 
+# Start time: 19:59:49 on Mar 10,2026
+# Loading work.part6_tb
+# Loading work.part6
+# Loading work.bcd_7seg
+add wave *
+run -all
+# ----------------------------------------
+#  SW(Bin) | SW(Dec) | Tens BCD | Ones BCD
+# ----------------------------------------
+#   000000 |    0    |   0000   |   0000
+#   000001 |    1    |   0000   |   0001
+#   000010 |    2    |   0000   |   0010
+#   000011 |    3    |   0000   |   0011
+#   000100 |    4    |   0000   |   0100
+#   000101 |    5    |   0000   |   0101
+#   000110 |    6    |   0000   |   0110
+#   000111 |    7    |   0000   |   0111
+#   001000 |    8    |   0000   |   1000
+#   001001 |    9    |   0000   |   1001
+#   001010 |   10    |   0001   |   0000
+#   001011 |   11    |   0001   |   0001
+#   001100 |   12    |   0001   |   0010
+#   001101 |   13    |   0001   |   0011
+#   001110 |   14    |   0001   |   0100
+#   001111 |   15    |   0001   |   0101
+#   010000 |   16    |   0001   |   0110
+#   010001 |   17    |   0001   |   0111
+#   010010 |   18    |   0001   |   1000
+#   010011 |   19    |   0001   |   1001
+#   010100 |   20    |   0010   |   0000
+#   010101 |   21    |   0010   |   0001
+#   010110 |   22    |   0010   |   0010
+#   010111 |   23    |   0010   |   0011
+#   011000 |   24    |   0010   |   0100
+#   011001 |   25    |   0010   |   0101
+#   011010 |   26    |   0010   |   0110
+#   011011 |   27    |   0010   |   0111
+#   011100 |   28    |   0010   |   1000
+#   011101 |   29    |   0010   |   1001
+#   011110 |   30    |   0011   |   0000
+#   011111 |   31    |   0011   |   0001
+#   100000 |   32    |   0011   |   0010
+#   100001 |   33    |   0011   |   0011
+#   100010 |   34    |   0011   |   0100
+#   100011 |   35    |   0011   |   0101
+#   100100 |   36    |   0011   |   0110
+#   100101 |   37    |   0011   |   0111
+#   100110 |   38    |   0011   |   1000
+#   100111 |   39    |   0011   |   1001
+#   101000 |   40    |   0100   |   0000
+#   101001 |   41    |   0100   |   0001
+#   101010 |   42    |   0100   |   0010
+#   101011 |   43    |   0100   |   0011
+#   101100 |   44    |   0100   |   0100
+#   101101 |   45    |   0100   |   0101
+#   101110 |   46    |   0100   |   0110
+#   101111 |   47    |   0100   |   0111
+#   110000 |   48    |   0100   |   1000
+#   110001 |   49    |   0100   |   1001
+#   110010 |   50    |   0101   |   0000
+#   110011 |   51    |   0101   |   0001
+#   110100 |   52    |   0101   |   0010
+#   110101 |   53    |   0101   |   0011
+#   110110 |   54    |   0101   |   0100
+#   110111 |   55    |   0101   |   0101
+#   111000 |   56    |   0101   |   0110
+#   111001 |   57    |   0101   |   0111
+#   111010 |   58    |   0101   |   1000
+#   111011 |   59    |   0101   |   1001
+#   111100 |   60    |   0110   |   0000
+#   111101 |   61    |   0110   |   0001
+#   111110 |   62    |   0110   |   0010
+#   111111 |   63    |   0110   |   0011
+# ----------------------------------------
+# Mo phong hoan tat.
+# ** Note: $stop    : D:/QUATUS/Lab2/part6/part6_tb.v(36)
+#    Time: 640 ns  Iteration: 0  Instance: /part6_tb
+# Break in Module part6_tb at D:/QUATUS/Lab2/part6/part6_tb.v line 36
+# End time: 20:00:19 on Mar 10,2026, Elapsed time: 0:00:30
+# Errors: 0, Warnings: 0

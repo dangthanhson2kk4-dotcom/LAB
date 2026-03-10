@@ -1,0 +1,28 @@
+`timescale 1ns / 1ps
+
+module mux4to1_2bit_tb;
+    reg [9:0] sw_tb;
+    wire [1:0] ledr_tb;
+
+    // Gọi module cần kiểm tra
+    mux4to1_2bit uut (
+        .SW(sw_tb),
+        .LEDR(ledr_tb)
+    );
+
+    initial begin
+        // Khởi tạo các giá trị đầu vào khác nhau để dễ phân biệt
+        sw_tb[1:0] = 2'b01; // U = 01
+        sw_tb[3:2] = 2'b10; // V = 10
+        sw_tb[5:4] = 2'b11; // W = 11
+        sw_tb[7:6] = 2'b00; // X = 00
+
+        // Kiểm tra từng lựa chọn của S (SW9-8)
+        sw_tb[9:8] = 2'b00; #20; // Chọn U -> LEDR phải là 01
+        sw_tb[9:8] = 2'b01; #20; // Chọn V -> LEDR phải là 10
+        sw_tb[9:8] = 2'b10; #20; // Chọn W -> LEDR phải là 11
+        sw_tb[9:8] = 2'b11; #20; // Chọn X -> LEDR phải là 00
+
+        $finish;
+    end
+endmodule

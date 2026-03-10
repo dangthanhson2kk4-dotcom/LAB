@@ -1,0 +1,21 @@
+module part2 (SW, LEDR);
+    input [9:0] SW;   // Các switches đầu vào
+    output [9:0] LEDR; // Các đèn LED đầu ra
+
+    wire s;
+    wire [3:0] X, Y, M;
+
+    // Gán các bit từ SW vào các biến trung gian theo yêu cầu
+    assign s = SW[9];
+    assign X = SW[3:0];
+    assign Y = SW[7:4];
+
+    // Thực hiện logic Multiplexer 4-bit wide
+    // Nếu s = 0 thì M = X, nếu s = 1 thì M = Y
+    assign M = (~{4{s}} & X) | ({4{s}} & Y);
+
+    // Gán kết quả ra LEDR
+    assign LEDR[3:0] = M;     // Output M
+    assign LEDR[9] = s;       // Hiển thị trạng thái switch chọn
+    assign LEDR[8:4] = 5'b0;  // Tắt các LED không dùng
+endmodule

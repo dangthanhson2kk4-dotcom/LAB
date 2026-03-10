@@ -1,0 +1,391 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/QUATUS/Lab2/part1/simulation/modelsim
+vbcd_7seg
+Z1 !s110 1773147578
+!i10b 1
+!s100 WgDmOh4=OFfi881c`O38?1
+I@9c?3=T88^NXJ>ZKA@_dk1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1773147483
+Z4 8D:/QUATUS/Lab2/part6/part6.v
+Z5 FD:/QUATUS/Lab2/part6/part6.v
+L0 2
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1773147578.000000
+Z8 !s107 D:/QUATUS/Lab2/part6/part6.v|
+Z9 !s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part6/part6.v|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vbcd_7seg_behavioral
+Z12 !s110 1773147314
+!i10b 1
+!s100 H]^XmUa_bL44SK7LNbJmC3
+Icm0l518F?0JSnA]6?dcXn1
+R2
+R0
+Z13 w1773147221
+Z14 8D:/QUATUS/Lab2/part5/part5.v
+Z15 FD:/QUATUS/Lab2/part5/part5.v
+L0 2
+R6
+r1
+!s85 0
+31
+Z16 !s108 1773147313.000000
+Z17 !s107 D:/QUATUS/Lab2/part5/part5.v|
+Z18 !s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part5/part5.v|
+!i113 1
+R10
+R11
+vDE10_LITE_Golden_Top
+!s110 1773145325
+!i10b 1
+!s100 mb5W]E^6Mm^]KTnoDNdK<3
+I8F6G6g;XkO[SXXmdkil902
+R2
+R0
+w1471888723
+8D:/QUATUS/Lab2/part1/de10_lite_golden_top.v
+FD:/QUATUS/Lab2/part1/de10_lite_golden_top.v
+L0 29
+R6
+r1
+!s85 0
+31
+!s108 1773145325.000000
+!s107 D:/QUATUS/Lab2/part1/de10_lite_golden_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/QUATUS/Lab2/part1|D:/QUATUS/Lab2/part1/de10_lite_golden_top.v|
+!i113 1
+o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+D:/QUATUS/Lab2/part1
+R11
+n@d@e10_@l@i@t@e_@golden_@top
+vfull_adder
+Z19 !s110 1773146887
+!i10b 1
+!s100 1gfKSZeUNo_L0k17IhmGF0
+IlFeY]j2eD__7H`AlXd2ka1
+R2
+R0
+Z20 w1773146763
+Z21 8D:/QUATUS/Lab2/part4/part4.v
+Z22 FD:/QUATUS/Lab2/part4/part4.v
+L0 17
+R6
+r1
+!s85 0
+31
+Z23 !s108 1773146887.000000
+Z24 !s107 D:/QUATUS/Lab2/part4/part4.v|
+Z25 !s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part4/part4.v|
+!i113 1
+R10
+R11
+vpart1
+!s110 1773145384
+!i10b 1
+!s100 6M0imX8WV<8ofm<42H5nR1
+Id40NWP:Nkeo`?5M22l>`M1
+R2
+R0
+w1773145377
+Z26 8D:/QUATUS/Lab2/part1/part1.v
+Z27 FD:/QUATUS/Lab2/part1/part1.v
+Z28 L0 23
+R6
+r1
+!s85 0
+31
+!s108 1773145383.000000
+Z29 !s107 D:/QUATUS/Lab2/part1/part1.v|
+Z30 !s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part1/part1.v|
+!i113 1
+R10
+R11
+vpart1_tb
+!s110 1773145345
+!i10b 1
+!s100 DcQ4AMPVemIBL??o;e^G^1
+IkEKF1HMYUAVXNL7aII^]J1
+R2
+R0
+w1773145259
+8D:/QUATUS/Lab2/part1/part1_tb.v
+FD:/QUATUS/Lab2/part1/part1_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773145345.000000
+!s107 D:/QUATUS/Lab2/part1/part1_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part1/part1_tb.v|
+!i113 1
+R10
+R11
+vpart2
+!s110 1773145991
+!i10b 1
+!s100 ?Lo_ACfmJPYL9ij4W@4W23
+IOc0oebckgXlO@iT^[Z]jd1
+R2
+R0
+w1773145808
+8D:/QUATUS/Lab2/part2/part2.v
+FD:/QUATUS/Lab2/part2/part2.v
+L0 21
+R6
+r1
+!s85 0
+31
+!s108 1773145991.000000
+!s107 D:/QUATUS/Lab2/part2/part2.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part2/part2.v|
+!i113 1
+R10
+R11
+vpart2_tb
+!s110 1773145992
+!i10b 1
+!s100 I@Mo_8>J7@PoBE9lmi3YE1
+Ih?[GG2eA3m:HP]a6GgL8m2
+R2
+R0
+w1773145865
+8D:/QUATUS/Lab2/part2/part2_tb.v
+FD:/QUATUS/Lab2/part2/part2_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773145992.000000
+!s107 D:/QUATUS/Lab2/part2/part2_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part2/part2_tb.v|
+!i113 1
+R10
+R11
+vpart3
+!s110 1773146432
+!i10b 1
+!s100 EW45>bz_U<TczzJSaWTUz2
+IjVaXgREhi`JHi<nW<TP4_1
+R2
+R0
+w1773146328
+8D:/QUATUS/Lab2/part3/part3.v
+FD:/QUATUS/Lab2/part3/part3.v
+R28
+R6
+r1
+!s85 0
+31
+!s108 1773146431.000000
+!s107 D:/QUATUS/Lab2/part3/part3.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part3/part3.v|
+!i113 1
+R10
+R11
+vpart3_tb
+!s110 1773146433
+!i10b 1
+!s100 @8?NNLbS718ZZj2Rm4g;P2
+IlXzQbBWWYBgG2<8hFaA1b3
+R2
+R0
+w1773146379
+8D:/QUATUS/Lab2/part3/part3_tb.v
+FD:/QUATUS/Lab2/part3/part3_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773146433.000000
+!s107 D:/QUATUS/Lab2/part3/part3_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part3/part3_tb.v|
+!i113 1
+R10
+R11
+vpart4
+R19
+!i10b 1
+!s100 @DV?`Ig7lC?loh;3e37Fg1
+ITaP`NkZZ8eami8ad2k5E42
+R2
+R0
+R20
+R21
+R22
+L0 41
+R6
+r1
+!s85 0
+31
+R23
+R24
+R25
+!i113 1
+R10
+R11
+vpart4_tb
+!s110 1773146888
+!i10b 1
+!s100 KXYV@gfgUPM3_6doLA39h1
+ISQHzoV37_F^3>G>^Ln<>k1
+R2
+R0
+w1773146803
+8D:/QUATUS/Lab2/part4/part4_tb.v
+FD:/QUATUS/Lab2/part4/part4_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773146888.000000
+!s107 D:/QUATUS/Lab2/part4/part4_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part4/part4_tb.v|
+!i113 1
+R10
+R11
+vpart5
+R12
+!i10b 1
+!s100 [BeBhL`f3nVPYg:>SoSmP0
+I^h=7Snoc]GX:e]nMT3I1C1
+R2
+R0
+R13
+R14
+R15
+Z31 L0 24
+R6
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 1
+R10
+R11
+vpart5_tb
+!s110 1773147315
+!i10b 1
+!s100 >;Ko>Wh4h14MV93]FO_;J3
+IIm`P71Y]<<[2HEbY5gRhH0
+R2
+R0
+w1773147259
+8D:/QUATUS/Lab2/part5/part5_tb.v
+FD:/QUATUS/Lab2/part5/part5_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773147315.000000
+!s107 D:/QUATUS/Lab2/part5/part5_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part5/part5_tb.v|
+!i113 1
+R10
+R11
+vpart6
+R1
+!i10b 1
+!s100 >h>1O;SD0T_MI=Xl42NCR2
+Il7^z4DT5;oP8N0<SlDml>0
+R2
+R0
+R3
+R4
+R5
+R31
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vpart6_tb
+!s110 1773147579
+!i10b 1
+!s100 B1d_j2_dMNJ_b2C9EdVJ>1
+ImG<_NEQ5NQm;RhThA3`>a0
+R2
+R0
+w1773147523
+8D:/QUATUS/Lab2/part6/part6_tb.v
+FD:/QUATUS/Lab2/part6/part6_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1773147579.000000
+!s107 D:/QUATUS/Lab2/part6/part6_tb.v|
+!s90 -reportprogress|300|-work|work|D:/QUATUS/Lab2/part6/part6_tb.v|
+!i113 1
+R10
+R11
+vPartI
+!s110 1773145343
+!i10b 1
+!s100 djzEX11a2=FzJh74NB_5W2
+ISNHUS@DFJ]WS=@GQ6VCSA0
+R2
+R0
+w1773145156
+R26
+R27
+R28
+R6
+r1
+!s85 0
+31
+!s108 1773145343.000000
+R29
+R30
+!i113 1
+R10
+R11
+n@part@i
+vrca_4bit
+R19
+!i10b 1
+!s100 b8CXInU`HPGLoI_gb1>kS2
+IHZ?J4gTHd@QinQQVRjQ6^3
+R2
+R0
+R20
+R21
+R22
+L0 27
+R6
+r1
+!s85 0
+31
+R23
+R24
+R25
+!i113 1
+R10
+R11
