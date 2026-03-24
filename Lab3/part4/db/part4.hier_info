@@ -1,0 +1,12 @@
+|part4
+D => qc_reg.DATAIN
+D => qb_reg.DATAIN
+D => qa_reg.DATAIN
+Clock => qb_reg.CLK
+Clock => qa_reg.LATCH_ENABLE
+Clock => qc_reg.CLK
+Qa <= qa_reg.DB_MAX_OUTPUT_PORT_TYPE
+Qb <= qb_reg.DB_MAX_OUTPUT_PORT_TYPE
+Qc <= qc_reg.DB_MAX_OUTPUT_PORT_TYPE
+
+
